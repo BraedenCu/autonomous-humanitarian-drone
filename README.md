@@ -1,5 +1,16 @@
 # CPSC381
 
+<p align="center">
+  <img src="assets/drone.png" alt="Autonomous aid delivery drone" width="500">
+</p>
+
+## Architecture
+
+<p align="center">
+  <img src="assets/architecture.png" alt="System architecture diagram" width="800">
+</p>
+
+
 ## Structure of Repository
 
 ### Inference + Training Files
